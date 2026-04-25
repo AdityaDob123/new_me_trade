@@ -1,0 +1,7 @@
+services:
+  trading-data-platform:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./trading_data_platform.db

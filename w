@@ -1,0 +1,2 @@
+https://github.com/AdityaDob123/new_me_trade
+ git init && git branch -M main && git remote add origin https://github.com/AdityaDob123/new_me_trade.git && git add . && git commit -m "Initial commit" && git push -u origin main

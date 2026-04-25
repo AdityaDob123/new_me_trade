@@ -1,0 +1,6 @@
+2026-04-25T04:47:22.075121Z | INFO | Starting trading data platform pipeline
+2026-04-25T04:47:22.085963Z | INFO | Tables are ready
+2026-04-25T04:47:22.105124Z | INFO | Raw ingestion complete: inserted=225
+2026-04-25T04:47:22.157208Z | INFO | Warehouse build complete: dim_inserted=5, fact_upserted=225
+2026-04-25T04:47:22.164149Z | INFO | Data quality checks passed
+2026-04-25T04:47:22.184155Z | INFO | Serving marts complete: signals=225, ai_features=225
